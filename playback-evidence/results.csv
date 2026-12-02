@@ -1,0 +1,289 @@
+id,kind,n,locked,center,consecutive,interleaved,agreement,locked_steps,center_steps,consecutive_steps,interleaved_steps,agreement_steps
+v_Billiards_g14_c04,Action,96,1,1,1,1,1,95,95,95,95,95
+v_Billiards_g09_c02,Action,96,1,1,1,1,1,93,93,93,93,93
+v_Billiards_g08_c05,Action,96,1,1,1,1,1,95,95,95,95,95
+v_Billiards_g20_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_PlayingGuitar_g10_c01,Action,96,0,1,1,1,0,37,36,36,36,37
+v_PlayingGuitar_g22_c02,Action,96,1,1,1,1,1,63,63,63,63,63
+v_PlayingGuitar_g14_c03,Action,96,1,1,1,1,1,88,88,88,88,88
+v_PlayingGuitar_g09_c01,Action,96,1,0,0,1,1,19,73,73,19,19
+v_FloorGymnastics_g25_c04,Action,96,0,1,1,1,1,15,76,76,76,76
+v_FloorGymnastics_g22_c03,Action,96,1,0,0,0,1,90,0,0,0,90
+v_FloorGymnastics_g14_c03,Action,96,1,1,1,1,1,95,95,95,95,95
+v_FloorGymnastics_g03_c04,Action,96,1,1,1,0,1,75,75,75,6,75
+v_SoccerPenalty_g13_c05,Action,96,1,1,1,1,1,92,92,92,92,92
+v_SoccerPenalty_g05_c04,Action,79,0,1,1,1,0,0,78,78,78,0
+v_SoccerPenalty_g20_c01,Action,96,1,1,1,0,1,77,77,77,6,77
+v_SoccerPenalty_g04_c02,Action,72,1,1,1,1,1,69,69,69,69,69
+v_PlayingFlute_g18_c01,Action,96,1,0,0,0,1,95,0,0,0,95
+v_PlayingFlute_g19_c01,Action,96,0,1,1,1,0,6,77,77,77,6
+v_PlayingFlute_g13_c01,Action,96,1,1,1,1,1,92,92,92,92,92
+v_PlayingFlute_g12_c03,Action,96,0,0,0,1,0,0,0,0,95,0
+v_GolfSwing_g07_c01,Action,96,1,1,0,1,1,68,68,12,68,68
+v_GolfSwing_g19_c02,Action,96,1,1,1,1,1,89,89,89,89,89
+v_GolfSwing_g04_c06,Action,96,1,1,1,1,1,71,71,71,71,71
+v_GolfSwing_g11_c02,Action,96,1,1,1,1,1,84,84,84,84,84
+v_HorseRace_g08_c05,Action,96,0,1,1,1,0,0,95,95,95,0
+v_HorseRace_g11_c05,Action,96,1,1,1,0,1,80,80,80,5,80
+v_HorseRace_g13_c05,Action,96,1,1,1,1,1,95,95,95,95,95
+v_HorseRace_g05_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_FieldHockeyPenalty_g18_c04,Action,95,1,1,1,1,1,94,94,94,94,94
+v_FieldHockeyPenalty_g14_c02,Action,96,0,0,0,1,0,26,26,26,31,26
+v_FieldHockeyPenalty_g20_c01,Action,96,0,1,1,1,0,7,74,74,74,7
+v_FieldHockeyPenalty_g01_c04,Action,96,1,1,1,1,1,48,48,48,48,48
+v_CuttingInKitchen_g17_c04,Action,96,0,1,1,1,0,16,71,71,71,16
+v_CuttingInKitchen_g03_c03,Action,96,1,1,1,0,1,52,52,52,16,52
+v_CuttingInKitchen_g24_c03,Action,96,0,0,0,0,0,29,29,29,29,29
+v_CuttingInKitchen_g20_c04,Action,96,1,1,1,1,1,36,36,36,36,36
+v_Rafting_g22_c03,Action,96,1,1,0,1,1,95,95,0,95,95
+v_Rafting_g18_c02,Action,78,1,0,0,0,1,36,15,15,15,36
+v_Rafting_g09_c04,Action,96,1,1,1,0,1,95,95,95,0,95
+v_Rafting_g04_c02,Action,96,1,0,0,0,1,92,0,0,0,92
+v_HulaHoop_g14_c02,Action,96,1,1,1,1,1,57,57,57,57,57
+v_HulaHoop_g20_c04,Action,96,0,0,1,1,1,28,28,55,55,55
+v_HulaHoop_g19_c03,Action,89,1,1,1,0,1,59,59,59,5,59
+v_HulaHoop_g22_c03,Action,95,1,1,1,1,1,57,57,57,57,57
+v_HorseRiding_g14_c07,Action,96,0,0,0,1,0,22,22,22,49,22
+v_HorseRiding_g02_c06,Action,96,1,1,1,1,1,80,80,80,80,80
+v_HorseRiding_g08_c01,Action,96,1,1,1,1,1,88,88,88,88,88
+v_HorseRiding_g23_c02,Action,96,1,1,1,1,1,76,76,76,76,76
+v_Skijet_g24_c03,Action,96,1,1,1,1,1,92,92,92,92,92
+v_Skijet_g13_c03,Action,96,0,0,0,0,0,80,80,80,80,80
+v_Skijet_g05_c01,Action,96,1,1,1,1,1,66,66,66,66,66
+v_Skijet_g25_c02,Action,96,1,1,1,0,1,89,89,89,2,89
+v_Punch_g12_c02,Action,96,1,1,1,0,1,95,95,95,0,95
+v_Punch_g14_c03,Action,96,0,0,0,1,0,53,53,53,41,53
+v_Punch_g05_c04,Action,96,1,1,1,1,1,60,60,60,60,60
+v_Punch_g23_c05,Action,96,1,1,1,1,1,95,95,95,95,95
+v_Skiing_g23_c04,Action,96,1,1,1,0,1,83,83,83,4,83
+v_Skiing_g12_c01,Action,96,1,1,1,0,1,95,95,95,0,95
+v_Skiing_g24_c01,Action,96,1,1,1,0,1,86,86,86,3,86
+v_Skiing_g09_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_IceDancing_g14_c05,Action,96,1,1,1,0,1,89,89,89,2,89
+v_IceDancing_g01_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_IceDancing_g11_c04,Action,96,1,1,0,1,1,95,95,0,95,95
+v_IceDancing_g10_c04,Action,96,0,0,1,0,0,0,0,95,0,0
+v_Fencing_g05_c03,Action,96,1,1,1,0,1,95,95,95,0,95
+v_Fencing_g10_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_Fencing_g17_c02,Action,96,1,0,1,0,1,95,0,95,0,95
+v_Fencing_g23_c03,Action,96,1,1,1,1,1,95,95,95,95,95
+v_Hammering_g06_c03,Action,96,1,0,1,0,1,17,42,17,42,17
+v_Hammering_g09_c06,Action,96,1,0,1,0,1,35,21,35,21,35
+v_Hammering_g20_c02,Action,96,0,0,0,0,0,29,29,29,29,29
+v_Hammering_g19_c06,Action,96,1,1,0,0,1,32,32,45,45,32
+v_PlayingDaf_g20_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_PlayingDaf_g02_c06,Action,96,0,1,0,0,0,68,8,68,68,68
+v_PlayingDaf_g16_c02,Action,96,0,0,0,1,0,26,26,26,32,26
+v_PlayingDaf_g09_c01,Action,96,1,1,1,1,1,95,95,95,95,95
+v_CricketBowling_g19_c06,Action,88,1,1,1,1,1,80,80,80,80,80
+v_CricketBowling_g21_c03,Action,79,1,1,1,1,1,78,78,78,78,78
+v_CricketBowling_g25_c02,Action,63,0,1,1,1,0,0,62,62,62,0
+v_CricketBowling_g11_c03,Action,96,1,0,0,1,1,89,2,2,89,89
+v_PizzaTossing_g24_c05,Action,92,1,1,1,1,1,86,86,86,86,86
+v_PizzaTossing_g01_c01,Action,96,1,1,1,1,1,95,95,95,95,95
+v_PizzaTossing_g07_c04,Action,96,1,1,1,0,1,95,95,95,0,95
+v_PizzaTossing_g16_c03,Action,96,1,1,1,1,1,81,81,81,81,81
+v_ApplyEyeMakeup_g17_c03,Action,94,0,0,0,0,0,12,12,12,12,12
+v_ApplyEyeMakeup_g01_c01,Action,96,1,1,1,1,1,36,36,36,36,36
+v_ApplyEyeMakeup_g13_c05,Action,96,0,0,0,1,0,29,29,29,26,29
+v_ApplyEyeMakeup_g16_c05,Action,96,0,1,0,1,0,29,40,29,40,29
+v_LongJump_g25_c03,Action,96,0,1,1,1,0,19,72,72,72,19
+v_LongJump_g04_c05,Action,96,0,0,0,0,0,0,0,0,0,0
+v_LongJump_g10_c01,Action,96,1,0,0,1,1,95,0,0,95,95
+v_LongJump_g08_c02,Action,96,0,0,1,1,0,0,0,95,95,0
+v_StillRings_g23_c01,Action,96,0,1,1,1,0,74,14,14,14,74
+v_StillRings_g10_c02,Action,96,1,1,1,1,1,95,95,95,95,95
+v_StillRings_g21_c04,Action,96,1,1,1,0,1,92,92,92,1,92
+v_StillRings_g02_c01,Action,96,1,0,0,1,1,95,0,0,95,95
+d435i-005_tomato_soup_can,RealSense,96,1,1,1,1,1,67,67,67,67,67
+d435i-005_tomato_soup_can_008_pudding_box_easy,RealSense,96,1,0,0,1,1,95,0,0,95,95
+d435i-005_tomato_soup_can_008_pudding_box_hard,RealSense,96,1,0,0,1,1,91,1,1,91,91
+d435i-006_mustard_bottle,RealSense,96,0,1,1,1,0,0,95,95,95,0
+d435i-006_mustard_bottle_010_potted_meat_can_005_tomato_soup_can,RealSense,96,0,1,0,0,0,0,95,0,0,0
+d435i-006_mustard_bottle_010_potted_meat_can_easy,RealSense,96,1,1,0,1,1,95,95,0,95,95
+d435i-006_mustard_bottle_010_potted_meat_can_hard,RealSense,96,0,1,1,1,0,0,95,95,95,0
+d435i-008_pudding_box,RealSense,96,0,0,1,0,0,0,0,95,0,0
+d435i-010_potted_meat_can,RealSense,96,0,0,0,0,0,0,0,0,0,0
+d435i-021_bleach_cleanser,RealSense,96,0,1,1,1,0,2,85,85,85,2
+d435i-021_bleach_cleanser_005_tomato_soup_can_008_pudding_box,RealSense,96,0,0,0,1,0,0,0,0,95,0
+azure-seq1,Kinect,96,0,0,0,1,0,26,26,26,54,26
+azure-seq10,Kinect,96,1,0,0,1,1,20,71,71,20,20
+azure-seq11,Kinect,96,1,0,0,0,1,95,0,0,0,95
+azure-seq2,Kinect,96,1,1,1,1,1,95,95,95,95,95
+azure-seq3,Kinect,96,0,1,1,1,0,10,73,73,73,10
+azure-seq5,Kinect,96,1,1,0,1,1,95,95,0,95,95
+azure-seq6,Kinect,96,1,1,1,1,1,95,95,95,95,95
+azure-seq9,Kinect,96,1,1,1,1,1,95,95,95,95,95
+davis-basketball-game,DAVIS dev,77,1,0,0,1,1,76,0,0,76,76
+davis-bmx-rider,DAVIS dev,85,1,0,0,1,1,84,0,0,84,84
+davis-butterfly,DAVIS dev,80,1,1,0,0,1,79,79,0,0,79
+davis-car-competition,DAVIS dev,66,1,0,0,0,0,65,0,0,0,0
+davis-cat,DAVIS dev,52,0,0,0,0,0,0,0,0,0,0
+davis-chairlift,DAVIS dev,96,0,1,1,1,0,0,95,95,95,0
+davis-circus,DAVIS dev,73,1,1,1,1,1,72,72,72,72,72
+davis-dog-competition,DAVIS dev,85,0,0,0,1,0,0,0,0,84,0
+davis-dolphins-show,DAVIS dev,74,0,1,1,1,0,0,73,73,73,0
+davis-drone-flying,DAVIS dev,70,1,0,0,1,1,69,0,0,69,69
+davis-ducks,DAVIS dev,75,0,0,0,0,0,0,0,0,0,0
+davis-giraffes,DAVIS dev,88,0,1,1,1,0,38,30,30,30,38
+davis-gym-ball,DAVIS dev,69,0,1,1,0,0,13,38,38,13,13
+davis-helicopter-landing,DAVIS dev,77,0,1,0,0,0,0,76,0,0,0
+davis-horse-race,DAVIS dev,80,1,1,1,0,1,79,79,79,0,79
+davis-hurdles-race,DAVIS dev,55,1,1,1,0,1,54,54,54,0,54
+davis-ice-hockey,DAVIS dev,52,0,1,1,1,0,0,51,51,51,0
+davis-jet-ski,DAVIS dev,83,1,0,0,0,1,82,0,0,0,82
+davis-juggling-selfie,DAVIS dev,78,1,0,0,0,1,77,0,0,0,77
+davis-kids-robot,DAVIS dev,75,1,0,0,1,1,74,0,0,74,74
+davis-mantaray,DAVIS dev,73,0,1,0,1,0,1,61,1,61,1
+davis-mascot,DAVIS dev,78,0,0,1,0,0,30,30,31,30,30
+davis-motorbike-race,DAVIS dev,88,0,1,1,0,0,0,87,87,0,0
+davis-obstacles,DAVIS dev,81,0,1,1,0,0,0,80,80,0,0
+davis-plane-exhibition,DAVIS dev,73,1,0,1,0,1,72,0,72,0,72
+davis-robot-battle,DAVIS dev,85,0,1,1,1,0,0,84,84,84,0
+davis-snowboard-race,DAVIS dev,75,1,1,0,0,1,1,1,72,72,1
+davis-swimmer,DAVIS dev,86,1,0,0,1,1,82,0,0,82,82
+davis-tram,DAVIS dev,84,0,0,0,1,0,0,0,0,83,0
+davis-trucks-race,DAVIS dev,78,1,1,0,0,1,77,77,0,0,77
+davis-baseball,DAVIS challenge,90,0,1,1,1,0,0,89,89,89,0
+davis-bears-ball,DAVIS challenge,78,1,0,0,0,1,77,0,0,0,77
+davis-city-ride,DAVIS challenge,70,0,0,0,1,0,0,0,0,69,0
+davis-crafting,DAVIS challenge,45,1,1,1,0,1,44,44,44,0,44
+davis-curling,DAVIS challenge,76,1,0,1,1,1,75,0,75,75,75
+davis-dribbling,DAVIS challenge,49,1,0,0,0,1,48,0,0,0,48
+davis-elephant-hyenas,DAVIS challenge,55,0,0,0,0,0,0,0,0,0,0
+davis-horses-kids,DAVIS challenge,78,0,0,1,0,0,0,0,77,0,0
+davis-kayak-race,DAVIS challenge,63,1,1,1,1,1,62,62,62,62,62
+davis-landing,DAVIS challenge,35,0,0,1,1,0,0,0,34,34,0
+davis-luggage,DAVIS challenge,83,1,1,0,0,1,0,0,81,81,0
+davis-marbles,DAVIS challenge,70,0,0,0,0,0,0,0,0,0,0
+davis-mermaid,DAVIS challenge,78,0,0,0,0,0,0,0,0,0,0
+davis-monster-trucks,DAVIS challenge,96,0,0,1,1,0,0,0,95,95,0
+davis-motorbike-indoors,DAVIS challenge,79,0,1,1,1,0,0,78,78,78,0
+davis-music-band,DAVIS challenge,87,1,1,1,1,1,84,84,84,84,84
+davis-obstacles-race,DAVIS challenge,48,0,0,0,1,0,9,9,9,28,9
+davis-peacock,DAVIS challenge,75,1,1,0,1,1,72,72,1,72,72
+davis-puppet,DAVIS challenge,96,0,1,1,0,0,1,92,92,1,1
+davis-robotic-arm,DAVIS challenge,82,0,0,0,0,0,0,0,0,0,0
+davis-rodeo,DAVIS challenge,85,0,1,1,1,0,0,84,84,84,0
+davis-sea-turtle,DAVIS challenge,90,0,0,1,0,0,75,75,9,75,75
+davis-skydiving-jumping,DAVIS challenge,75,1,1,1,1,1,74,74,74,74,74
+davis-snowboard-sand,DAVIS challenge,55,1,1,1,1,1,54,54,54,54,54
+davis-surfer,DAVIS challenge,80,0,1,1,0,0,0,79,79,0,0
+davis-table-tennis,DAVIS challenge,70,0,0,0,1,0,0,0,0,69,0
+davis-twist-dance,DAVIS challenge,83,1,1,1,0,1,82,82,82,0,82
+davis-volleyball-beach,DAVIS challenge,73,1,0,0,0,1,72,0,0,0,72
+davis-water-slide,DAVIS challenge,88,0,1,1,1,0,0,84,84,84,0
+davis-weightlifting,DAVIS challenge,90,0,0,1,1,0,0,0,89,89,0
+MOT16-01,Pedestrians,96,1,1,0,1,1,95,95,0,95,95
+MOT16-02,Pedestrians,96,0,1,0,0,0,0,95,0,0,0
+MOT16-03,Pedestrians,96,1,0,0,0,1,95,0,0,0,95
+MOT16-04,Pedestrians,96,1,1,1,1,1,89,89,89,89,89
+MOT16-05,Pedestrians,96,0,0,1,0,0,0,0,95,0,0
+MOT16-06,Pedestrians,96,1,0,1,1,1,95,0,95,95,95
+MOT16-07,Pedestrians,96,1,1,1,1,1,95,95,95,95,95
+MOT16-08,Pedestrians,96,1,0,0,0,1,95,0,0,0,95
+MOT16-09,Pedestrians,96,0,0,1,1,0,0,0,95,95,0
+MOT16-10,Pedestrians,96,0,0,1,1,0,0,0,95,95,0
+MOT16-11,Pedestrians,96,0,1,0,0,0,0,95,0,0,0
+MOT16-12,Pedestrians,96,1,1,1,1,1,95,95,95,95,95
+MOT16-13,Pedestrians,96,1,1,1,1,1,95,95,95,95,95
+MOT16-14,Pedestrians,96,0,1,1,1,1,0,95,95,95,95
+aloha-cabinet-006,Robot,96,0,0,0,0,0,13,13,13,13,13
+aloha-cabinet-080,Robot,96,1,1,0,1,1,51,51,16,51,51
+aloha-cabinet-004,Robot,96,0,0,0,0,0,14,14,14,14,14
+aloha-cabinet-066,Robot,96,1,1,1,1,1,69,69,69,69,69
+aloha-cabinet-031,Robot,96,1,0,1,1,1,70,9,70,70,70
+aloha-cabinet-067,Robot,96,1,1,1,1,1,59,59,59,59,59
+aloha-cabinet-012,Robot,96,0,0,1,1,0,14,14,58,58,14
+aloha-cabinet-013,Robot,96,0,0,1,1,0,10,10,65,65,10
+aloha-cabinet-083,Robot,96,0,1,1,1,0,9,69,69,69,9
+aloha-cabinet-007,Robot,96,0,0,0,0,0,13,13,13,13,13
+aloha-cabinet-039,Robot,96,1,1,1,1,1,53,53,53,53,53
+aloha-cabinet-042,Robot,96,0,0,0,1,0,11,11,11,65,11
+aloha-wash_pan-005,Robot,96,1,1,1,1,1,61,61,61,61,61
+aloha-wash_pan-016,Robot,96,1,1,1,1,1,62,62,62,62,62
+aloha-wash_pan-045,Robot,96,0,1,1,1,0,12,63,63,63,12
+aloha-wash_pan-040,Robot,96,0,1,1,1,0,16,53,53,53,16
+aloha-wash_pan-036,Robot,96,0,1,1,1,1,15,56,56,56,56
+aloha-wash_pan-008,Robot,96,1,1,1,1,1,61,61,61,61,61
+aloha-wash_pan-029,Robot,96,0,0,0,1,0,16,16,16,53,16
+aloha-wash_pan-039,Robot,96,0,1,1,1,0,9,71,71,71,9
+aloha-wash_pan-014,Robot,96,1,1,1,1,1,66,66,66,66,66
+aloha-wash_pan-006,Robot,96,0,1,1,1,1,8,72,72,72,72
+aloha-wash_pan-031,Robot,96,0,1,1,1,0,12,62,62,62,12
+aloha-wash_pan-007,Robot,96,1,1,1,1,1,65,65,65,65,65
+aloha-chair-037,Robot,96,1,0,0,0,1,62,12,12,12,62
+aloha-chair-003,Robot,96,1,0,0,0,1,65,11,11,11,65
+aloha-chair-022,Robot,96,1,1,0,1,1,67,67,10,67,67
+aloha-chair-011,Robot,96,1,1,1,1,1,60,60,60,60,60
+aloha-chair-032,Robot,96,1,1,1,1,1,68,68,68,68,68
+aloha-chair-005,Robot,96,0,0,0,0,0,8,8,8,8,8
+aloha-chair-018,Robot,96,1,1,1,1,1,69,69,69,69,69
+aloha-chair-007,Robot,96,0,1,0,1,0,5,80,5,80,5
+aloha-chair-039,Robot,96,0,1,1,1,1,14,58,58,58,58
+aloha-chair-026,Robot,96,1,1,1,1,1,59,59,59,59,59
+aloha-chair-036,Robot,96,1,1,1,1,1,67,67,67,67,67
+aloha-chair-014,Robot,96,1,1,1,1,1,63,63,63,63,63
+aloha-elevator-017,Robot,96,1,1,0,0,1,54,54,15,15,54
+aloha-elevator-007,Robot,96,1,1,1,1,1,66,66,66,66,66
+aloha-elevator-014,Robot,96,1,1,1,1,1,57,57,57,57,57
+aloha-elevator-018,Robot,96,0,0,0,1,0,19,19,19,43,19
+aloha-elevator-012,Robot,96,0,1,1,1,1,12,62,62,62,62
+aloha-elevator-008,Robot,96,0,0,1,1,0,12,12,63,63,12
+aloha-elevator-015,Robot,96,1,0,0,0,1,59,14,14,14,59
+aloha-elevator-000,Robot,96,1,1,1,0,1,62,62,62,12,62
+aloha-elevator-004,Robot,96,1,1,1,1,1,31,31,31,31,31
+aloha-elevator-010,Robot,96,0,1,1,1,0,15,54,54,54,15
+aloha-elevator-019,Robot,96,0,0,0,0,0,10,10,10,10,10
+aloha-elevator-001,Robot,96,1,1,1,1,1,56,56,56,56,56
+aloha-chair-000,Robot,96,1,1,1,1,1,59,59,59,59,59
+aloha-chair-001,Robot,96,1,0,1,1,1,66,10,66,66,66
+aloha-chair-002,Robot,96,1,1,0,0,1,61,61,13,13,61
+aloha-chair-004,Robot,96,0,0,0,0,0,8,8,8,8,8
+aloha-chair-006,Robot,96,1,0,1,0,1,67,10,67,10,67
+aloha-chair-008,Robot,96,1,0,0,1,1,64,12,12,64,64
+aloha-chair-009,Robot,96,1,1,1,1,1,66,66,66,66,66
+aloha-chair-010,Robot,96,0,0,0,0,0,12,12,12,12,12
+aloha-chair-012,Robot,96,0,1,1,1,0,12,61,61,61,12
+aloha-chair-013,Robot,96,0,1,1,1,0,11,65,65,65,11
+aloha-chair-015,Robot,96,0,1,1,1,0,9,69,69,69,9
+aloha-chair-016,Robot,96,0,1,1,1,0,10,69,69,69,10
+aloha-chair-017,Robot,96,0,1,1,1,1,10,68,68,68,68
+aloha-chair-019,Robot,96,0,1,1,1,0,7,75,75,75,7
+aloha-chair-020,Robot,96,1,1,1,0,1,80,80,80,5,80
+aloha-chair-021,Robot,96,1,0,0,0,1,66,11,11,11,66
+aloha-chair-023,Robot,96,0,1,1,1,1,10,67,67,67,67
+aloha-chair-024,Robot,96,1,1,1,1,1,66,66,66,66,66
+aloha-chair-025,Robot,96,1,0,1,1,1,70,9,70,70,70
+aloha-chair-027,Robot,96,0,1,1,1,0,12,62,62,62,12
+aloha-chair-028,Robot,96,1,1,1,1,1,68,68,68,68,68
+aloha-chair-029,Robot,96,1,1,1,1,1,71,71,71,71,71
+aloha-chair-030,Robot,96,0,0,1,1,0,7,7,76,76,7
+aloha-chair-031,Robot,96,0,1,1,1,0,12,63,63,63,12
+aloha-chair-033,Robot,96,1,1,1,1,1,62,62,62,62,62
+aloha-chair-034,Robot,96,1,1,1,1,1,64,64,64,64,64
+aloha-chair-035,Robot,96,0,1,1,1,0,10,67,67,67,10
+aloha-chair-038,Robot,96,1,0,0,0,1,66,11,11,11,66
+aloha-chair-040,Robot,96,1,1,1,1,1,63,63,63,63,63
+aloha-chair-041,Robot,96,0,1,1,1,1,9,70,70,70,70
+aloha-chair-042,Robot,96,1,1,1,1,1,58,58,58,58,58
+aloha-chair-043,Robot,96,1,1,1,0,1,65,65,65,11,65
+aloha-chair-044,Robot,96,1,1,1,1,1,62,62,62,62,62
+aloha-chair-045,Robot,96,1,1,1,1,1,62,62,62,62,62
+aloha-chair-046,Robot,96,0,1,1,1,1,13,59,59,59,59
+aloha-chair-047,Robot,96,0,1,1,1,0,7,74,74,74,7
+aloha-chair-048,Robot,96,1,1,1,1,1,48,48,48,48,48
+aloha-chair-049,Robot,96,1,1,1,1,1,67,67,67,67,67
+aloha-chair-050,Robot,96,1,1,1,1,1,71,71,71,71,71
+aloha-chair-051,Robot,96,1,0,0,0,0,64,11,11,11,11
+aloha-chair-052,Robot,96,1,1,0,0,1,71,71,9,9,71
+aloha-chair-053,Robot,96,0,0,1,1,0,6,6,78,78,6
+aloha-chair-054,Robot,96,1,1,1,1,1,75,75,75,75,75
+aloha-elevator-002,Robot,96,1,1,1,1,1,63,63,63,63,63
+aloha-elevator-003,Robot,96,1,0,1,0,1,69,9,69,9,69
+aloha-elevator-005,Robot,96,0,1,1,1,1,18,47,47,47,47
+aloha-elevator-006,Robot,96,1,0,1,1,1,52,16,52,52,52
+aloha-elevator-009,Robot,96,1,1,1,1,1,76,76,76,76,76
+aloha-elevator-011,Robot,96,1,0,1,0,1,55,15,55,15,55
+aloha-elevator-013,Robot,96,1,1,1,1,1,62,62,62,62,62
+aloha-elevator-016,Robot,96,0,1,1,1,0,18,47,47,47,18
